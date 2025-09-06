@@ -1,0 +1,62 @@
+section .slider img {
+    min-height: 440px;
+}
+section .slider .text{
+    color: black;
+}
+section .slider .text span {
+    color: red;
+}
+section .slider .text p {
+    opacity: 0.8;
+}
+section .slider .text h5 {
+    margin-bottom: 2rem;
+}
+section .slider .text button {
+    margin-top: 1rem;
+}
+.carousel-caption.text {
+    position: absolute;
+    top: 18%;  
+    left: 5%;
+    text-align: left;
+    min-width: 100px;
+    padding: 0;
+}
+.product img {
+    min-height: 216px;
+    max-height: 228px;
+    min-width: 100%;
+}
+.product h5 {
+    margin-bottom: 0.5rem;
+    color: #1f1e1ed2;
+}
+.product h4 {
+    color: rgba(0, 0, 0, 0.779);
+    margin-bottom: 0;
+}
+.product button {
+    margin-top: 0.5rem;
+}
+/*  Icons Hero */
+section.main-hero .container{
+    background-color: var(--secondary);
+}
+section.main-hero .icons {
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    border-left: 1px solid var(--main-text);
+    color: var(--main-text);
+}
+section.main-hero .icons .icon {
+    margin-right: 1.5rem;
+    font-size: 30px;
+}
+section.main-hero .icons h3 {
+    font-size: 22px;
+    font-weight: bold;
+}

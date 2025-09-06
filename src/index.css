@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+* {
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+body {
+}
+:root {
+  --bgColor: #f6f6f6;
+  --samaye: #F6F9FC;
+  --secondary: #fff;
+  --main-text: rgba(21, 20, 20, 0.941);
+  --black: #000;
+  --border: #00000072;
+  --sub-text: rgba(40, 39, 39, 0.975);
+  --primary: #fff;
+  --blue: #2B3445;
+}
+.dark {
+  --bgColor: #1D2021;
+  --samaye: #252b32;
+  --secondary: #000000e7;
+  --main-text: rgba(245, 243, 243, 0.913);
+  --black: #fff;
+  --border: #eeeeee8c;
+  --sub-text: rgba(250, 247, 247, 0.836);
+}
+.application {
+    background-color: var(--bgColor);
+}
+.head {
+  background-color: var(--secondary);
+}
+button {
+  all: unset;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+a {
+  all: unset;
+}
+.icon-keyboard_arrow_up {
+  position: fixed;
+  bottom: 5%;
+  right: 3%;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 25px;
+  color: var(--primary);
+  background-color:dodgerblue;
+  text-align: center;
+  z-index: 2;
+}
+@media (max-width: 600px) {
+  .icon-keyboard_arrow_up {
+  font-size: 20px;
+  opacity: 0.5;
+}
+}
